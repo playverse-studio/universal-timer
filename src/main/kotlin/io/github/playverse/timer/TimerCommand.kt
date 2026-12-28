@@ -25,7 +25,7 @@ private typealias Context = CommandContext<CommandSourceStack>
 internal object TimerCommand {
 
     fun register(dispatcher: CommandDispatcher<CommandSourceStack>) {
-        val root = dispatcher.register(
+        dispatcher.register(
             literal("timers").executes(::open)
                 .then(literal("list").executes(::list))
                 .then(admin("create").then(id().then(time().then(title().executes(::create)))))
@@ -49,7 +49,6 @@ internal object TimerCommand {
                     )
                 )
         )
-        dispatcher.register(literal("타이머").executes(::open).redirect(root))
     }
 
     private fun admin(name: String): LiteralArgumentBuilder<CommandSourceStack> = literal(name).requires { it.hasPermission(2) }
