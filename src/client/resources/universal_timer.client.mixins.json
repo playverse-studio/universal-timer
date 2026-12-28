@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "io.github.playverse.timer.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"BossHealthOverlayAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

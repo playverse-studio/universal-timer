@@ -1,0 +1,204 @@
+{
+	"title": {
+		"translate": "universal_timer.title"
+	},
+	"style": "material",
+	"width": 720,
+	"height": 480,
+	"padding": 12,
+	"content": {
+		"type": "row",
+		"gap": 12,
+		"children": [
+			{
+				"id": "timers",
+				"type": "panel",
+				"weight": 1,
+				"align": "fill"
+			},
+			{
+				"id": "form",
+				"visible": false,
+				"type": "scroll",
+				"width": 262,
+				"align": "fill",
+				"children": [
+					{
+						"type": "group",
+						"width": 250,
+						"align": "start",
+						"padding": 14,
+						"gap": 8,
+						"children": [
+							{
+								"type": "label",
+								"text": {
+									"translate": "universal_timer.new"
+								},
+								"size": 18
+							},
+							{
+								"type": "label",
+								"text": {
+									"translate": "universal_timer.title_field"
+								},
+								"size": 12,
+								"color": "on_surface_variant"
+							},
+							{
+								"id": "title",
+								"type": "text_field",
+								"max_length": 32,
+								"hint": {
+									"translate": "universal_timer.title_field.hint"
+								}
+							},
+							{
+								"id": "type",
+								"type": "radio_group",
+								"horizontal": true,
+								"value": "countdown",
+								"items": [
+									{
+										"value": "countdown",
+										"text": {
+											"translate": "universal_timer.type.countdown"
+										}
+									},
+									{
+										"value": "stopwatch",
+										"text": {
+											"translate": "universal_timer.type.stopwatch"
+										}
+									}
+								]
+							},
+							{
+								"id": "length",
+								"type": "column",
+								"gap": 8,
+								"children": [
+									{
+										"type": "row",
+										"gap": 6,
+										"children": [
+											{
+												"id": "minutes",
+												"type": "text_field",
+												"value": "5",
+												"max_length": 4,
+												"weight": 1
+											},
+											{
+												"type": "label",
+												"text": {
+													"translate": "universal_timer.minutes"
+												}
+											},
+											{
+												"id": "seconds",
+												"type": "text_field",
+												"value": "0",
+												"max_length": 4,
+												"weight": 1
+											},
+											{
+												"type": "label",
+												"text": {
+													"translate": "universal_timer.seconds"
+												}
+											}
+										]
+									},
+									{
+										"type": "flow",
+										"gap": 4,
+										"children": [
+											{
+												"id": "preset_1",
+												"type": "button",
+												"variant": "outlined",
+												"size": 12,
+												"text": {
+													"translate": "universal_timer.preset",
+													"with": [
+														"1"
+													]
+												}
+											},
+											{
+												"id": "preset_3",
+												"type": "button",
+												"variant": "outlined",
+												"size": 12,
+												"text": {
+													"translate": "universal_timer.preset",
+													"with": [
+														"3"
+													]
+												}
+											},
+											{
+												"id": "preset_5",
+												"type": "button",
+												"variant": "outlined",
+												"size": 12,
+												"text": {
+													"translate": "universal_timer.preset",
+													"with": [
+														"5"
+													]
+												}
+											},
+											{
+												"id": "preset_10",
+												"type": "button",
+												"variant": "outlined",
+												"size": 12,
+												"text": {
+													"translate": "universal_timer.preset",
+													"with": [
+														"10"
+													]
+												}
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "label",
+								"text": {
+									"translate": "universal_timer.audience"
+								},
+								"size": 12,
+								"color": "on_surface_variant"
+							},
+							{
+								"id": "audiences",
+								"type": "panel"
+							},
+							{
+								"id": "error",
+								"type": "label",
+								"color": "error",
+								"size": 12,
+								"visible": false
+							},
+							{
+								"id": "create",
+								"type": "button",
+								"variant": "filled",
+								"align": "fill",
+								"default": true,
+								"text": {
+									"translate": "universal_timer.create"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

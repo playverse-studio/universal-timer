@@ -1,0 +1,46 @@
+{
+	"schemaVersion": 1,
+	"id": "universal_timer",
+	"version": "${version}",
+	"name": "Universal Timer",
+	"description": "Countdowns and stopwatches for everyone, a team or a player.",
+	"authors": [
+		"Playverse"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "io.github.playverse.timer.UniversalTimer",
+				"adapter": "kotlin"
+			}
+		],
+		"client": [
+			{
+				"value": "io.github.playverse.timer.client.TimerClient",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		{
+			"config": "universal_timer.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*",
+		"universal_config": "*",
+		"universal_nickname": "*"
+	},
+	"suggests": {
+		"universal_team": "*",
+		"universal_mission": "*",
+		"universal_window": ">=1.3.0"
+	}
+}
