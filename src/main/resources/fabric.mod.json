@@ -11,16 +11,10 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			{
-				"value": "io.github.playverse.timer.UniversalTimer",
-				"adapter": "kotlin"
-			}
+			"io.github.playverse.timer.UniversalTimerFabric"
 		],
 		"client": [
-			{
-				"value": "io.github.playverse.timer.client.TimerClient",
-				"adapter": "kotlin"
-			}
+			"io.github.playverse.timer.client.TimerClientFabric"
 		]
 	},
 	"mixins": [
